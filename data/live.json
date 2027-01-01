@@ -1,1 +1,89 @@
-[]
+[
+  {
+    "id": "demo-001",
+    "league": "Premier League",
+    "home": "Arsenal",
+    "away": "Chelsea",
+    "startTime": "2027-01-01T20:00:00+03:00",
+    "prediction": "Arsenal to win",
+    "odds": "1.85",
+    "homeScore": 1,
+    "awayScore": 0,
+    "predictionStatus": "pending",
+    "embedUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ"
+  },
+  {
+    "id": "demo-002",
+    "league": "La Liga",
+    "home": "Barcelona",
+    "away": "Real Madrid",
+    "startTime": "2027-01-01T19:30:00+03:00",
+    "prediction": "Over 2.5 goals",
+    "odds": "1.90",
+    "homeScore": 2,
+    "awayScore": 1,
+    "predictionStatus": "pending",
+    "embedUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ"
+  },
+  {
+    "id": "demo-003",
+    "league": "Serie A",
+    "home": "Inter Milan",
+    "away": "AC Milan",
+    "startTime": "2027-01-01T19:00:00+03:00",
+    "prediction": "Both teams to score",
+    "odds": "1.75",
+    "homeScore": 1,
+    "awayScore": 1,
+    "predictionStatus": "pending",
+    "embedUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ"
+  },
+  {
+    "id": "demo-004",
+    "league": "Bundesliga",
+    "home": "Bayern Munich",
+    "away": "Borussia Dortmund",
+    "startTime": "2027-01-01T18:30:00+03:00",
+    "prediction": "Bayern Munich to win",
+    "odds": "1.65",
+    "homeScore": 3,
+    "awayScore": 1,
+    "predictionStatus": "won"
+  },
+  {
+    "id": "demo-005",
+    "league": "Ligue 1",
+    "home": "Paris Saint-Germain",
+    "away": "Marseille",
+    "startTime": "2027-01-01T17:00:00+03:00",
+    "prediction": "Marseille to win",
+    "odds": "3.20",
+    "homeScore": 2,
+    "awayScore": 0,
+    "predictionStatus": "lost"
+  },
+  {
+    "id": "demo-006",
+    "league": "Eredivisie",
+    "home": "Ajax",
+    "away": "PSV Eindhoven",
+    "startTime": "2027-01-01T20:50:00+03:00",
+    "prediction": "Over 1.5 goals",
+    "odds": "1.45",
+    "homeScore": 0,
+    "awayScore": 0,
+    "predictionStatus": "pending"
+  },
+  {
+    "id": "demo-007",
+    "league": "Primeira Liga",
+    "home": "Benfica",
+    "away": "Porto",
+    "startTime": "2027-01-01T21:20:00+03:00",
+    "prediction": "Draw",
+    "odds": "3.10",
+    "homeScore": 0,
+    "awayScore": 0,
+    "predictionStatus": "pending"
+  }
+]
