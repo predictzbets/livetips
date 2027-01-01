@@ -1,3 +1,4 @@
+(function(){
 const $=id=>document.getElementById(id);let games=[],teams={};
 const FEED="https://raw.githubusercontent.com/predictzbets/viscotips/main/data/predictions.json";
 const TEAM_FEED="https://raw.githubusercontent.com/predictzbets/viscotips/main/data/teams.json";
@@ -11,3 +12,4 @@ function card(g,now){const state=timing(g,now),h=logo(g.home),a=logo(g.away),sco
 function render(){const now=Date.now(),rank={live:0,upcoming:1,finished:2,unknown:3};const sorted=games.slice().sort((a,b)=>rank[timing(a,now)]-rank[timing(b,now)]||Date.parse(a.startTime||a.date+"T"+(a.time||"00:00")+":00+03:00")-Date.parse(b.startTime||b.date+"T"+(b.time||"00:00")+":00+03:00"));$("live-count").innerHTML='<span class="live-blink">● '+sorted.filter(g=>timing(g,now)==="live").length+' LIVE</span>';$("stream-buttons").innerHTML=sorted.length?sorted.map(g=>card(g,now)).join(""):'<p class="muted">No live-centre matches have been added yet.</p>'}
 async function load(){try{const [r,t]=await Promise.all([fetch(FEED,{cache:"no-store"}),fetch(TEAM_FEED,{cache:"no-store"})]);if(!r.ok)throw Error("Predictions feed unavailable");const data=await r.json();games=(Array.isArray(data)?data:[]).filter(p=>p.liveMatch===true);teams=t.ok?await t.json():{};render()}catch(e){$("stream-buttons").innerHTML='<p class="muted">Matches are temporarily unavailable. Please refresh.</p>';console.error(e)}}
 document.querySelectorAll("[data-year]").forEach(e=>e.textContent=new Date().getFullYear());document.querySelector(".menu-toggle")?.addEventListener("click",()=>document.querySelector(".nav")?.classList.toggle("open"));load();setInterval(load,60000);
+})();
