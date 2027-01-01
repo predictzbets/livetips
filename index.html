@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Daily football and sports predictions, match insights and recent results from LIVETIPS.">
+  <title>LIVETIPS — Smarter Matchday Insights</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="announcement"><span class="live-dot"></span> MATCHDAY CENTRE <span class="announce-divider">/</span> Daily picks, results & insights</div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span><span>LIVETIPS<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="#predictions">Predictions</a>
+      <a href="#results">Results</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="https://t.me/" target="_blank" rel="noopener">Join Telegram <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR MATCHDAY EDGE</div>
+        <h1>See the game.<br><em>Read the moment.</em></h1>
+        <p>Clear match insights and daily predictions across the sports you follow. Follow the picks, check the form, and make your own informed decisions.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#predictions">Explore today's picks <span>→</span></a><a class="quiet-link" href="#results">View recent results</a></div>
+        <div class="hero-note"><span class="note-icon">✦</span> Updated with our central predictions feed</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract football matchday illustration">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-ball">⚽</div><div class="art-label label-top">MATCHDAY<br><b>LIVE</b></div>
+        <div class="art-label label-bottom"><span>DATA-LED</span><b>INSIGHTS</b></div>
+        <div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
+      </div>
+    </section>
+
+    <section class="stats-section" aria-label="Prediction performance">
+      <div class="stats-intro"><span class="eyebrow">THE NUMBERS</span><h2>Recent performance</h2><p>Based on settled picks in the shared feed.</p></div>
+      <div class="stat-box"><span>WON</span><strong id="stat-won">—</strong><small>Successful picks</small></div>
+      <div class="stat-box"><span>LOST</span><strong id="stat-lost">—</strong><small>Unsuccessful picks</small></div>
+      <div class="stat-box"><span>WIN RATE</span><strong id="stat-rate">—</strong><small>Settled picks only</small></div>
+    </section>
+
+    <section class="content-section" id="predictions">
+      <div class="section-heading"><div><span class="eyebrow">PICK YOUR MARKET</span><h2>Today's predictions</h2><p>Fresh picks across our available sports.</p></div><span class="date-chip" id="today-label">TODAY</span></div>
+      <div class="sport-filters" id="sport-filters"><button class="filter active" data-sport="All">All sports</button></div>
+      <div class="prediction-list" id="prediction-list"><div class="loading-state">Loading today's predictions…</div></div>
+      <div class="empty-state" id="empty-state" hidden>No predictions available for this filter today.</div>
+    </section>
+
+    <section class="results-band" id="results">
+      <div><span class="eyebrow">TRACK THE FORM</span><h2>Every pick tells a story.</h2><p>Check the latest settled results and follow performance over time.</p></div>
+      <div class="result-summary"><div><span>SETTLED PICKS</span><b id="settled-count">—</b></div><div><span>WIN RATE</span><b id="result-rate">—</b></div><a href="#predictions">Back to today's picks ↗</a></div>
+    </section>
+    <section class="about-section" id="about"><span class="eyebrow">ABOUT LIVETIPS</span><h2>Information first.<br><em>Decisions are yours.</em></h2><p>Our content is for information and entertainment. Predictions are not guarantees. Please bet responsibly and only where legal.</p></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">L</span><span>LIVETIPS<span class="brand-period">.</span></span></a><span>Independent match insights. Bet responsibly.</span><span>© <span id="year"></span> LIVETIPS</span></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
