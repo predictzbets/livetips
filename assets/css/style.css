@@ -28,3 +28,31 @@
 .match-detail-footer{display:flex;justify-content:space-between;gap:12px;padding:13px 15px;color:#969da3;font-size:9px}
 .match-detail-footer a{color:var(--orange2);font-weight:800}
 @media(max-width:720px){.live-list-page{grid-template-columns:1fr}.match-detail-teams{padding:24px 10px 18px}.match-detail-teams .feature-team img,.match-detail-teams .feature-logo-fallback{width:62px;height:62px}.match-detail-footer{flex-direction:column}}
+
+
+/* Live list cards use the same visual system as prediction cards */
+.live-list-page .live-list-card{display:grid;gap:10px;text-align:left;cursor:pointer;color:#171819;background:#e9e8e4;border:1px solid #f3f0eb;border-radius:11px;padding:13px}
+.live-list-page .live-list-card.vip-card{background:#282019;color:#f6e5d5;border-color:#a85a2e}
+.live-list-card .card-top,.live-list-card .match-row,.live-list-card .card-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.live-list-card .league{font-size:9px;color:#6c6e70}
+.live-list-card.vip-card .league,.live-list-card.vip-card .card-bottom{color:#bba28e}
+.live-list-card .team{flex:1;display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;min-width:0}
+.live-list-card .team:last-child{justify-content:flex-end;text-align:right}
+.live-list-card .team img{width:30px;height:30px;object-fit:contain;background:#fff;border:1px solid #d1d2ce;border-radius:50%;padding:3px;flex:none}
+.live-list-card .tip-box{background:#17191c;color:#f3f3f1;padding:10px 11px;border-radius:7px;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px}
+.live-list-card .tip-box strong{font-size:12px}
+.live-list-card .tip-box .odds{font-size:11px;color:#ffb07f;white-space:nowrap}
+.live-list-card .live-score{font:700 20px 'Space Grotesk';white-space:nowrap}
+.live-list-card .live-score-separator{font-size:13px;color:#85898b;font-weight:800}
+.live-list-card .score-positive{color:#79d99c}
+.live-list-card .score-negative{color:#ff656b}
+.live-list-card .score-void{color:#ffd34f}
+.live-list-card .score-neutral{color:#d9dce0}
+.live-list-card .card-bottom{font-size:9px}
+.live-list-card .card-bottom .result-status{font-size:8px;padding:5px 7px}
+.live-list-card .live-blink{color:#ff5b5f;font-size:8px}
+.live-list-card .live-card-open{margin-top:0;padding-top:8px;border-top:1px solid #d0d0cc;color:#b84f18;font-size:8px;font-weight:900;letter-spacing:.8px}
+.live-list-card.vip-card .live-card-open{border-color:#57402f;color:#ffb17e}
+.live-list-card .ended-tag,.live-list-card .upcoming-tag{color:#686e73}
+.live-list-card.vip-card .ended-tag,.live-list-card.vip-card .upcoming-tag{color:#d1b9a5}
+@media(max-width:720px){.live-list-page .live-list-card{padding:12px}.live-list-card .team{font-size:10px}.live-list-card .team img{width:27px;height:27px}.live-list-card .live-score{font-size:18px}}
