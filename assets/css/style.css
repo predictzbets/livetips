@@ -86,3 +86,24 @@
 .live-list-card.vip-card .live-score-separator{color:#a99a8c}
 .live-list-card.vip-card .score-live-label{color:#ff5b5f;text-shadow:none}
 .live-list-card.vip-card .score-live-label.finished-label{color:#bba28e}
+
+/* Larger live page statistics, labels and result marks */
+.live-stats-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:17px 0 20px;padding:15px 9px;background:#171c25;border:1px solid #39404a;border-radius:10px}
+.live-stat{min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.live-stat b{font:800 clamp(27px,7vw,47px)/1 'Space Grotesk';letter-spacing:-1px;color:#ff9a55}
+.live-stat span{font:800 clamp(7px,1.8vw,10px)/1.2 'Space Grotesk';letter-spacing:.3px;color:#f4f0e7}
+.live-stat-now b{color:#ff5b5f}.live-stat-vip b{color:#f3bd6b}
+.live-list-card .tag{font-size:11px;padding:7px 11px;border-radius:6px;letter-spacing:.8px}
+.live-list-card .card-bottom .result-status{font-size:11px;padding:7px 10px;border-radius:6px}
+.live-list-card .ended-tag,.live-list-card .upcoming-tag{font-size:10px;font-weight:900}
+.live-list-card .live-blink{font-size:10px}
+.live-list-card .score-live-label{font-size:10px}
+.live-list-card .tip-box{justify-content:flex-start}
+.live-list-card .tip-answer{flex:1;min-width:0}
+.live-list-card .tip-answer strong{display:block;overflow-wrap:anywhere;line-height:1.35}
+.live-list-card .tip-outcome{display:inline-grid;place-items:center;flex:0 0 auto;width:27px;height:27px;border-radius:50%;font:900 18px/1 'Space Grotesk';margin-left:2px}
+.live-list-card .tip-outcome.won{background:#ccebd6;color:#1d6a3b}
+.live-list-card .tip-outcome.lost{background:#f2cece;color:#b9312b}
+.live-list-card .tip-outcome.void{background:#d4d5d4;color:#505456}
+.live-list-card .tip-box .odds{margin-left:auto;flex:none}
+@media(max-width:520px){.live-stats-grid{gap:3px;padding:13px 4px;margin:15px 0 18px}.live-stat b{font-size:clamp(25px,7vw,36px)}.live-stat span{font-size:7px;letter-spacing:0}.live-list-card .tag{font-size:10px;padding:6px 9px}.live-list-card .card-bottom .result-status{font-size:10px;padding:6px 8px}.live-list-card .ended-tag,.live-list-card .upcoming-tag,.live-list-card .live-blink{font-size:9px}.live-list-card .tip-outcome{width:24px;height:24px;font-size:16px}}
