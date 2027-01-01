@@ -1,0 +1,9 @@
+[
+  {
+    "id": "stream-1",
+    "name": "Main broadcast",
+    "match": "Example FC vs Example United",
+    "startTime": "2027-01-01T20:00:00+03:00",
+    "embedUrl": ""
+  }
+]
