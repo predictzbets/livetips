@@ -56,3 +56,23 @@
 .live-list-card .ended-tag,.live-list-card .upcoming-tag{color:#686e73}
 .live-list-card.vip-card .ended-tag,.live-list-card.vip-card .upcoming-tag{color:#d1b9a5}
 @media(max-width:720px){.live-list-page .live-list-card{padding:12px}.live-list-card .team{font-size:10px}.live-list-card .team img{width:27px;height:27px}.live-list-card .live-score{font-size:18px}}
+
+
+/* Higher-contrast live scores and visible live indicator */
+.live-list-stats{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.live-list-stats #total-games{color:#f2f2f2;font-size:10px;font-weight:900;letter-spacing:.4px}
+.live-list-stats #live-count{font-size:10px}
+.live-list-card .live-score-wrap{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:65px}
+.live-list-card .score-live-label{font-size:9px;font-weight:900;letter-spacing:.7px;color:#ff3b45;white-space:nowrap;text-shadow:0 1px 0 #fff}
+.live-list-card .score-live-label.finished-label{color:#5b6268}
+.live-list-card .live-score-line{display:flex;align-items:center;justify-content:center;gap:7px}
+.live-list-card .live-score{font-size:27px;font-weight:900;line-height:1.05;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+.live-list-card .score-positive{color:#087a3d;text-shadow:0 1px 0 #fff}
+.live-list-card .score-negative{color:#c62828;text-shadow:0 1px 0 #fff}
+.live-list-card .score-void{color:#8a6200;text-shadow:0 1px 0 #fff}
+.live-list-card .score-neutral{color:#25292d;text-shadow:0 1px 0 #fff}
+.live-list-card .live-score-separator{font-size:16px;color:#34383c;font-weight:900}
+.match-detail-action{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+.match-player-wrap{width:100%;aspect-ratio:16/9;position:relative;background:#000;border:1px solid #30343a;border-radius:8px;overflow:hidden;min-height:190px}
+.match-player-wrap .match-iframe{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(max-width:480px){.live-list-stats{gap:7px}.live-list-stats #total-games,.live-list-stats #live-count{font-size:8px}.live-list-card .live-score{font-size:25px}}
