@@ -76,3 +76,13 @@
 .match-player-wrap{width:100%;aspect-ratio:16/9;position:relative;background:#000;border:1px solid #30343a;border-radius:8px;overflow:hidden;min-height:190px}
 .match-player-wrap .match-iframe{position:absolute;inset:0;width:100%;height:100%;display:block}
 @media(max-width:480px){.live-list-stats{gap:7px}.live-list-stats #total-games,.live-list-stats #live-count{font-size:8px}.live-list-card .live-score{font-size:25px}}
+
+/* Keep VIP live scores in their original softer colour style */
+.live-list-card.vip-card .live-score{ text-shadow:none; }
+.live-list-card.vip-card .score-positive{color:#79d99c;text-shadow:none}
+.live-list-card.vip-card .score-negative{color:#ff656b;text-shadow:none}
+.live-list-card.vip-card .score-void{color:#ffd34f;text-shadow:none}
+.live-list-card.vip-card .score-neutral{color:#d9dce0;text-shadow:none}
+.live-list-card.vip-card .live-score-separator{color:#a99a8c}
+.live-list-card.vip-card .score-live-label{color:#ff5b5f;text-shadow:none}
+.live-list-card.vip-card .score-live-label.finished-label{color:#bba28e}
