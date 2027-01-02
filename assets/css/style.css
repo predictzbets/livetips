@@ -137,3 +137,17 @@
 .stage-final-score span{font-size:9px;font-weight:900;letter-spacing:1px;color:#b8b5b1}
 .match-player-wrap{margin-top:12px;box-shadow:0 12px 35px #0009}
 @media(max-width:480px){.match-player-stage{min-height:265px;padding:20px 10px}.stage-logo{width:55%;opacity:.08}.stage-teams{font-size:clamp(15px,4.4vw,21px)}.stage-final-score{gap:13px}}
+
+
+/* Match the homepage result tiles on live prediction answers */
+.live-list-card .tip-outcome{display:inline-grid;place-items:center;vertical-align:middle;flex:0 0 38px;width:38px;height:38px;min-width:38px;border:1px solid transparent;border-radius:10px;margin:0 0 0 6px;font:900 27px/1 "Space Grotesk";color:#fff;box-shadow:inset 0 1px 0 #ffffff20}
+.live-list-card .tip-outcome.won{background:#20a957;border-color:#16964a;color:#fff}
+.live-list-card .tip-outcome.lost{background:#df3034;border-color:#c9252a;color:#fff}
+.live-list-card .tip-outcome.void{background:#858b91;border-color:#747a80;color:#fff}
+@media(max-width:520px){.live-list-card .tip-outcome{flex-basis:32px;width:32px;height:32px;min-width:32px;border-radius:8px;font-size:23px;margin-left:5px}}
+
+/* Pending-count notification on each sport category */
+.sport-tab{display:inline-flex;align-items:center;gap:7px}
+.sport-tab-name{display:inline-block}
+.sport-pending-count{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:#ff762f;color:#17100b;font:800 10px/1 "DM Sans";box-shadow:0 0 0 1px #ffb17e55}
+.sport-tab.active .sport-pending-count{background:#17100b;color:#ffb17e;box-shadow:none}
